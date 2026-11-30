@@ -1,0 +1,22 @@
+{
+  "name": "portsenai-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API do portfólio PortSenai",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "criar-editor": "node scripts/criarEditor.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2"
+  }
+}
